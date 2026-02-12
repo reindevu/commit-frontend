@@ -15,7 +15,7 @@ function CopyIcon() {
 }
 
 export default function App() {
-  const apiBase = (import.meta.env.VITE_API_URL as string | undefined) ?? 'http://localhost:8000'
+  const apiBase = import.meta.env.VITE_API_URL
   const [text, setText] = useState('')
   const [loading, setLoading] = useState(false)
   const [items, setItems] = useState<SuggestItem[]>([])
